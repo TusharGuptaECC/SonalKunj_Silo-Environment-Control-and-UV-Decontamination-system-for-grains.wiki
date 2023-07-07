@@ -9,14 +9,14 @@
 - Open to suggestions of any kind in code and documentation.
 ## Table of Contents:
 
-- [Introduction](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#introduction)
-- [Need for the System](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#need-for-the-system)
-- [Scalability](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#scalability)
-- [Features](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#features)
-- [System Description](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#system-description)
-- [Current Problems](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#current-problems)
-- [PCB images](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#pcb-images)
-- [Development Cycle Schedule](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/_new#development-cycle-schedule)
+- [Introduction](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#introduction)
+- [Need for the System](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#need-for-the-system)
+- [Scalability](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#scalability)
+- [Features](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#features)
+- [System Description](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#system-description)
+- [Current Problems](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#current-problems)
+- [PCB images](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#pcb-images)
+- [Development Cycle Schedule](https://github.com/TusharGuptaECC/SonalKunj_Silo-Environment-Control-and-UV-Decontamination-system-for-grains/wiki/Home/_edit#development-cycle-schedule)
 ## Introduction:
 The SonalKunj_Silo project aims to build a smart warehouse with an environment control and UV decontamination system for monitoring food grain storage. By leveraging embedded systems and IoT technology, this system ensures optimal storage conditions. The integration of temperature, humidity, and gas concentration sensors enables real-time environmental regulation. The collected data is sent to Google Sheets for analytics, facilitating informed decision-making.
 
