@@ -1,6 +1,6 @@
 # Welcome to the IntelliSilo-Environment-Control-and-UV-Decontamination-system-for-grains wiki!
-![silo_image](https://github.com/TusharGuptaECC/IntelliSilo-Environment-Control-and-UV-Decontamination-system-for-grains/assets/64915891/8208c0ce-d61b-4d9b-b774-586261af750a)
-- image credits : storagetanksmanufacturers.com
+![i5](https://github.com/TusharGuptaECC/IntelliSilo-Environment-Control-and-UV-Decontamination-system-for-grains/assets/64915891/ca2209bb-9f2f-4d8d-88f1-8bc3a9318d35)
+- image credits : wikipedia
 
 ## **NOTE** *from the Developer*  
 - This project is in initial phase of development.
