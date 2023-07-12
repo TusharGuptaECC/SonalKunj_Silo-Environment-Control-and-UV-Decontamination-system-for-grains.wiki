@@ -3,8 +3,7 @@
 - image credits : wikipedia
 
 ## **NOTE** *from the Developer*  
-- This project is in initial phase of development.
-- Only first phase has been completed.
+- Project's first phase of development has been completed.
 - Sorry for low quality of images of systems control panel.
 - Open to suggestions of any kind in code and documentation.
 ## Table of Contents:
